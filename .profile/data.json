@@ -1,0 +1,314 @@
+{
+ "key": "dcaceffd",
+ "stars": 3,
+ "contributions": 97,
+ "repos": 18,
+ "followers": 3,
+ "languages": [
+  [
+   "TypeScript",
+   1685854
+  ],
+  [
+   "PHP",
+   544012
+  ],
+  [
+   "HTML",
+   486054
+  ],
+  [
+   "JavaScript",
+   252525
+  ],
+  [
+   "CSS",
+   198477
+  ],
+  [
+   "Astro",
+   54311
+  ],
+  [
+   "Java",
+   2590
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 11,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 2,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 3
+ },
+ "pins": [
+  {
+   "name": "ping-pong-league",
+   "url": "https://github.com/NikkuRek/ping-pong-league",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "capri-desktop",
+   "url": "https://github.com/NikkuRek/capri-desktop",
+   "text": "Capri, the Project Capricorn construct from Cyberpunk: Edgerunners 2, living on your desktop and narrating what Claude Code is doing.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "ping-pong-league",
+   "url": "https://github.com/NikkuRek/ping-pong-league",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "NikkuRek",
+   "url": "https://github.com/NikkuRek/NikkuRek",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "gift-card",
+   "url": "https://github.com/NikkuRek/gift-card",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "client-form",
+   "url": "https://github.com/NikkuRek/client-form",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "portafolio-unasec",
+   "url": "https://github.com/NikkuRek/portafolio-unasec",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Astro",
+   "topics": []
+  },
+  {
+   "name": "capri-desktop",
+   "url": "https://github.com/NikkuRek/capri-desktop",
+   "text": "Capri, the Project Capricorn construct from Cyberpunk: Edgerunners 2, living on your desktop and narrating what Claude Code is doing.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Calculadora-USDT",
+   "url": "https://github.com/NikkuRek/Calculadora-USDT",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "PokeDraft",
+   "url": "https://github.com/NikkuRek/PokeDraft",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "WereWolf-Guide",
+   "url": "https://github.com/NikkuRek/WereWolf-Guide",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "assist-control",
+   "url": "https://github.com/NikkuRek/assist-control",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "NKR-Complements",
+   "url": "https://github.com/NikkuRek/NKR-Complements",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "SistemaDeCensos",
+   "url": "https://github.com/NikkuRek/SistemaDeCensos",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "SGCC-views",
+   "url": "https://github.com/NikkuRek/SGCC-views",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "SGCC",
+   "url": "https://github.com/NikkuRek/SGCC",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "calculadora",
+   "url": "https://github.com/NikkuRek/calculadora",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "liga-ping-pong-backend",
+   "url": "https://github.com/NikkuRek/liga-ping-pong-backend",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "2109",
+   "url": "https://github.com/NikkuRek/2109",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "RepositorioCPinto",
+   "url": "https://github.com/NikkuRek/RepositorioCPinto",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  }
+ ]
+}
