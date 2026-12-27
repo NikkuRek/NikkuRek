@@ -1,8 +1,8 @@
 {
- "key": "dcaceffd",
+ "key": "81ee9f25",
  "stars": 3,
- "contributions": 97,
- "repos": 18,
+ "contributions": 96,
+ "repos": 17,
  "followers": 3,
  "languages": [
   [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 2,
+    "c": 3,
     "day": 27,
     "today": true
    },
@@ -138,12 +138,12 @@
    "topics": []
   },
   {
-   "name": "capri-desktop",
-   "url": "https://github.com/NikkuRek/capri-desktop",
-   "text": "Capri, the Project Capricorn construct from Cyberpunk: Edgerunners 2, living on your desktop and narrating what Claude Code is doing.",
-   "fork": true,
+   "name": "PokeDraft",
+   "url": "https://github.com/NikkuRek/PokeDraft",
+   "text": "",
+   "fork": false,
    "stars": 0,
-   "language": "JavaScript",
+   "language": "TypeScript",
    "topics": []
   }
  ],
@@ -191,15 +191,6 @@
    "fork": false,
    "stars": 0,
    "language": "Astro",
-   "topics": []
-  },
-  {
-   "name": "capri-desktop",
-   "url": "https://github.com/NikkuRek/capri-desktop",
-   "text": "Capri, the Project Capricorn construct from Cyberpunk: Edgerunners 2, living on your desktop and narrating what Claude Code is doing.",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
    "topics": []
   },
   {
