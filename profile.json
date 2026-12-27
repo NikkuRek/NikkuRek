@@ -42,11 +42,11 @@
     "items": [
       {
         "icon": "code",
-        "label": "IT Support Analyst & Full-Stack Dev — shipping apps with TypeScript, Vue 3, React, Next.js, Laravel & Node.js"
+        "label": "IT Support Analyst & Full-Stack Dev"
       },
       {
         "icon": "dns",
-        "label": "By day: MikroTik, FortiGate, Active Directory, Docker & Linux infra at a medical center"
+        "label": "MikroTik, FortiGate, Active Directory, Docker & AlmaLinux"
       },
       {
         "icon": "terminal",
@@ -54,7 +54,7 @@
       },
       {
         "icon": "bolt",
-        "label": "Dev workflow powered by Antigravity & Google ecosystem (Gemini, Stitch, NotebookLM, etc.)"
+        "label": "Dev workflow powered by Antigravity & Google ecosystem."
       },
       {
         "icon": "school",
