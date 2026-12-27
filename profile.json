@@ -41,16 +41,24 @@
     "title": "About me",
     "items": [
       {
-        "icon": "book_ribbon",
-        "label": "Student & Full-Stack Web Developer"
+        "icon": "code",
+        "label": "IT Support Analyst & Full-Stack Dev — shipping apps with TypeScript, Vue 3, React, Next.js, Laravel & Node.js"
       },
       {
-        "icon": "code",
-        "label": "Building modern web apps with TypeScript, Next.js & Node.js"
+        "icon": "dns",
+        "label": "By day: MikroTik, FortiGate, Active Directory, Docker & Linux infra at a medical center"
       },
       {
         "icon": "terminal",
-        "label": "Daily driving CachyOS, Windows & Android"
+        "label": "Daily driving CachyOS (Niri + Noctalia)"
+      },
+      {
+        "icon": "bolt",
+        "label": "Dev workflow powered by Antigravity & Google ecosystem (Gemini, Stitch, NotebookLM, etc.)"
+      },
+      {
+        "icon": "school",
+        "label": "TSU in Informatic & Systems Engineering student at UNASEC (Lara)"
       }
     ]
   },
@@ -58,11 +66,19 @@
     "title": "Tech stack",
     "groups": [
       {
-        "title": "Frontend",
+        "title": "Core Stack • Strongest",
         "items": [
           {
             "icon": "brand:typescript",
             "label": "TypeScript"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "Node.js"
+          },
+          {
+            "icon": "brand:express",
+            "label": "Express"
           },
           {
             "icon": "brand:react",
@@ -75,27 +91,109 @@
           {
             "icon": "brand:tailwindcss",
             "label": "Tailwind CSS"
+          },
+          {
+            "icon": "brand:vite",
+            "label": "Vite"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
           }
         ]
       },
       {
-        "title": "Backend & Tools",
+        "title": "Infra & SysAdmin • Daily Ops",
         "items": [
           {
-            "icon": "brand:nodedotjs",
-            "label": "Node.js"
-          },
-          {
-            "icon": "brand:postgresql",
-            "label": "PostgreSQL"
+            "icon": "brand:linux",
+            "label": "Linux"
           },
           {
             "icon": "brand:docker",
             "label": "Docker"
           },
           {
-            "icon": "brand:git",
-            "label": "Git"
+            "icon": "brand:podman",
+            "label": "Podman"
+          },
+          {
+            "icon": "brand:mikrotik",
+            "label": "MikroTik"
+          },
+          {
+            "icon": "brand:fortinet",
+            "label": "FortiGate"
+          },
+          {
+            "icon": "dns",
+            "label": "Active Directory"
+          },
+          {
+            "icon": "brand:apache",
+            "label": "Apache"
+          },
+          {
+            "icon": "brand:cpanel",
+            "label": "cPanel"
+          }
+        ]
+      },
+      {
+        "title": "Working Knowledge • Data & Apps",
+        "items": [
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          },
+          {
+            "icon": "brand:supabase",
+            "label": "Supabase"
+          },
+          {
+            "icon": "brand:mysql",
+            "label": "MySQL"
+          },
+          {
+            "icon": "brand:mariadb",
+            "label": "MariaDB"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:astro",
+            "label": "Astro"
+          },
+          {
+            "icon": "brand:electron",
+            "label": "Electron"
+          },
+          {
+            "icon": "brand:capacitor",
+            "label": "Capacitor"
+          }
+        ]
+      },
+      {
+        "title": "Exploring & Growing",
+        "items": [
+          {
+            "icon": "brand:vuedotjs",
+            "label": "Vue 3"
+          },
+          {
+            "icon": "brand:laravel",
+            "label": "Laravel"
+          },
+          {
+            "icon": "brand:php",
+            "label": "PHP"
+          },
+          {
+            "icon": "code",
+            "label": "C#"
           }
         ]
       },
